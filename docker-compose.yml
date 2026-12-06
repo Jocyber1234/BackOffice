@@ -1,0 +1,10 @@
+services:
+  backoffice:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: backoffice-web:latest
+    container_name: backoffice-web
+    ports:
+      - "8080:80"
+    restart: unless-stopped
