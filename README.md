@@ -67,3 +67,13 @@ BackOffice/
   python -m http.server 8080
   ```
   จากนั้นเปิด `http://localhost:8080`
+- **วิธีที่ 3 (Docker / Docker Compose):**
+  ```powershell
+  docker compose up -d --build
+  ```
+  จากนั้นเปิด `http://localhost:8080`
+- **วิธีที่ 4 (Build จาก GitHub โดยตรงเข้า Docker):**
+  ```powershell
+  docker build -t backoffice-web https://github.com/Jocyber1234/BackOffice.git#main
+  docker run -d -p 8080:80 --name backoffice-web backoffice-web
+  ```
